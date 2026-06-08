@@ -2,8 +2,8 @@
 
 A minimal personal bookmarks app — save links, keep them private or share publicly via your unique `@handle` profile.
 
-**Live Demo:** [your-vercel-url.vercel.app](https://your-vercel-url.vercel.app)  
-**GitHub:** [github.com/yourusername/bookmarks-app](https://github.com/yourusername/bookmarks-app)
+**Live Demo:** https://bookmarks-app-mern.vercel.app  
+**GitHub:** https://github.com/VrutikPatel100/bookmarks-app_mern
 
 ---
 
